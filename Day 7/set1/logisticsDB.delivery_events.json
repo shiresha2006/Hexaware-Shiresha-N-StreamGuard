@@ -1,0 +1,32 @@
+[{
+  "_id": {
+    "$oid": "6b28457365f0283d383e95f0"
+  },
+  "shipmentId": 1,
+  "status": "Picked Up",
+  "location": "Chennai Hub"
+},
+{
+  "_id": {
+    "$oid": "6b28457365f0283d383e95f1"
+  },
+  "shipmentId": 1,
+  "status": "Delivered (Late)",
+  "location": "Chennai Hub"
+},
+{
+  "_id": {
+    "$oid": "6b28457365f0283d383e95f2"
+  },
+  "shipmentId": 2,
+  "status": "Picked Up",
+  "location": "Chennai Hub"
+},
+{
+  "_id": {
+    "$oid": "6b28457365f0283d383e95f3"
+  },
+  "shipmentId": 3,
+  "status": "Delivered",
+  "location": "Mumbai Hub"
+}]

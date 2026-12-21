@@ -1,0 +1,153 @@
+[{
+  "_id": {
+    "$oid": "6b2830a9cb18dd7f4b97e276"
+  },
+  "orderId": 1,
+  "customer": "Arjun Rao",
+  "city": "Chennai",
+  "orderDate": {
+    "$date": "2026-10-05T00:00:00.000Z"
+  },
+  "status": "Completed",
+  "items": [
+    {
+      "product": "Laptop Pro",
+      "qty": 1,
+      "price": 60000
+    },
+    {
+      "product": "Wireless Mouse",
+      "qty": 2,
+      "price": 1000
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2830a9cb18dd7f4b97e277"
+  },
+  "orderId": 2,
+  "customer": "Arjun Rao",
+  "city": "Chennai",
+  "orderDate": {
+    "$date": "2026-10-18T00:00:00.000Z"
+  },
+  "status": "Completed",
+  "items": [
+    {
+      "product": "Office Chair",
+      "qty": 1,
+      "price": 8000
+    },
+    {
+      "product": "Mechanical Keyboard",
+      "qty": 1,
+      "price": 3000
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2830a9cb18dd7f4b97e278"
+  },
+  "orderId": 3,
+  "customer": "Arjun Rao",
+  "city": "Chennai",
+  "orderDate": {
+    "$date": "2026-11-02T00:00:00.000Z"
+  },
+  "status": "Completed",
+  "items": [
+    {
+      "product": "Coffee Maker",
+      "qty": 2,
+      "price": 4000
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2830a9cb18dd7f4b97e279"
+  },
+  "orderId": 4,
+  "customer": "Arjun Rao",
+  "city": "Chennai",
+  "orderDate": {
+    "$date": "2026-12-01T00:00:00.000Z"
+  },
+  "status": "Pending",
+  "items": [
+    {
+      "product": "Wireless Mouse",
+      "qty": 3,
+      "price": 1000
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2830a9cb18dd7f4b97e27a"
+  },
+  "orderId": 5,
+  "customer": "Priya Sharma",
+  "city": "Bengaluru",
+  "orderDate": {
+    "$date": "2026-10-18T00:00:00.000Z"
+  },
+  "status": "Completed",
+  "items": [
+    {
+      "product": "Laptop Pro",
+      "qty": 1,
+      "price": 60000
+    },
+    {
+      "product": "Standing Desk",
+      "qty": 1,
+      "price": 15000
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2830a9cb18dd7f4b97e27b"
+  },
+  "orderId": 6,
+  "customer": "Priya Sharma",
+  "city": "Bengaluru",
+  "orderDate": {
+    "$date": "2026-11-15T00:00:00.000Z"
+  },
+  "status": "Completed",
+  "items": [
+    {
+      "product": "Office Chair",
+      "qty": 2,
+      "price": 8000
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2830a9cb18dd7f4b97e27c"
+  },
+  "orderId": 7,
+  "customer": "Vikram Menon",
+  "city": "Chennai",
+  "orderDate": {
+    "$date": "2026-12-05T00:00:00.000Z"
+  },
+  "status": "Pending",
+  "items": [
+    {
+      "product": "Mechanical Keyboard",
+      "qty": 2,
+      "price": 3000
+    },
+    {
+      "product": "Coffee Maker",
+      "qty": 1,
+      "price": 4000
+    }
+  ]
+}]

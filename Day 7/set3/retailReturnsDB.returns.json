@@ -1,0 +1,44 @@
+[{
+  "_id": {
+    "$oid": "6b285359c996e4003917001b"
+  },
+  "returnId": 1,
+  "product": "Running Shoes",
+  "store": "T Nagar Flagship",
+  "customer": "Ananya Verma",
+  "qty": 3,
+  "refundAmount": 9000
+},
+{
+  "_id": {
+    "$oid": "6b285359c996e4003917001c"
+  },
+  "returnId": 2,
+  "product": "Running Shoes",
+  "store": "Indiranagar Store",
+  "customer": "Vikram Menon",
+  "qty": 2,
+  "refundAmount": 6000
+},
+{
+  "_id": {
+    "$oid": "6b285359c996e4003917001d"
+  },
+  "returnId": 3,
+  "product": "Bluetooth Earbuds",
+  "store": "Jubilee Hills Mart",
+  "customer": "Priya Sharma",
+  "qty": 4,
+  "refundAmount": 10000
+},
+{
+  "_id": {
+    "$oid": "6b285359c996e4003917001e"
+  },
+  "returnId": 4,
+  "product": "Winter Jacket",
+  "store": "Bandra West Store",
+  "customer": "Divya Iyer",
+  "qty": 2,
+  "refundAmount": 8000
+}]
