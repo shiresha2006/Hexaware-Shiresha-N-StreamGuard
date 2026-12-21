@@ -1,0 +1,66 @@
+[{
+  "_id": {
+    "$oid": "6b28456a65f0283d383e95ea"
+  },
+  "shipmentId": 1,
+  "customerId": 1,
+  "carrierId": 1,
+  "expectedDays": 2,
+  "actualDays": 6,
+  "shippingCost": 1500
+},
+{
+  "_id": {
+    "$oid": "6b28456a65f0283d383e95eb"
+  },
+  "shipmentId": 2,
+  "customerId": 1,
+  "carrierId": 1,
+  "expectedDays": 3,
+  "actualDays": 6,
+  "shippingCost": 1200
+},
+{
+  "_id": {
+    "$oid": "6b28456a65f0283d383e95ec"
+  },
+  "shipmentId": 3,
+  "customerId": 1,
+  "carrierId": 2,
+  "expectedDays": 4,
+  "actualDays": 4,
+  "shippingCost": 900
+},
+{
+  "_id": {
+    "$oid": "6b28456a65f0283d383e95ed"
+  },
+  "shipmentId": 4,
+  "customerId": 1,
+  "carrierId": 3,
+  "expectedDays": 3,
+  "actualDays": 6,
+  "shippingCost": 2000
+},
+{
+  "_id": {
+    "$oid": "6b28456a65f0283d383e95ee"
+  },
+  "shipmentId": 5,
+  "customerId": 2,
+  "carrierId": 2,
+  "expectedDays": 2,
+  "actualDays": 3,
+  "shippingCost": 1400
+},
+{
+  "_id": {
+    "$oid": "6b28456a65f0283d383e95ef"
+  },
+  "shipmentId": 6,
+  "customerId": 2,
+  "carrierId": 3,
+  "expectedDays": 3,
+  "actualDays": 5,
+  "shippingCost": 1800
+}]

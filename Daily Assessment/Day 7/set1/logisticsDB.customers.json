@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "6b28455a65f0283d383e95e7"
+  },
+  "customerId": 1,
+  "customerName": "Arjun Rao",
+  "city": "Chennai"
+},
+{
+  "_id": {
+    "$oid": "6b28455a65f0283d383e95e8"
+  },
+  "customerId": 2,
+  "customerName": "Priya Sharma",
+  "city": "Bengaluru"
+},
+{
+  "_id": {
+    "$oid": "6b28455a65f0283d383e95e9"
+  },
+  "customerId": 3,
+  "customerName": "Vikram Menon",
+  "city": "Mumbai"
+}]

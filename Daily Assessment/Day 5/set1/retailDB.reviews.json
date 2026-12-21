@@ -1,0 +1,20 @@
+[{
+  "_id": {
+    "$oid": "6b27ea345b931f8bed9f2b3f"
+  },
+  "sku": "SKU001",
+  "reviewer": "Arjun",
+  "rating": 5,
+  "comment": "Smooth wireless mouse",
+  "verified": true
+},
+{
+  "_id": {
+    "$oid": "6b27ea345b931f8bed9f2b41"
+  },
+  "sku": "SKU002",
+  "reviewer": "Karthik",
+  "rating": 4,
+  "comment": "Washed well, actually comfortable",
+  "verified": false
+}]

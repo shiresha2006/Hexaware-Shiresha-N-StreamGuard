@@ -1,0 +1,80 @@
+[{
+  "_id": {
+    "$oid": "6b28379b0cf5fdfa8baa879b"
+  },
+  "claimId": "CLM-101",
+  "status": "Settled",
+  "damageCategory": "Collision",
+  "settlementDays": 12,
+  "note": "Front bumper replaced."
+},
+{
+  "_id": {
+    "$oid": "6b28379b0cf5fdfa8baa879c"
+  },
+  "claimId": "CLM-102",
+  "status": "Settled",
+  "damageCategory": "Flood",
+  "settlementDays": 20,
+  "note": "Engine water damage verified."
+},
+{
+  "_id": {
+    "$oid": "6b28379b0cf5fdfa8baa879d"
+  },
+  "claimId": "CLM-103",
+  "status": "Approved",
+  "damageCategory": "Collision",
+  "settlementDays": 8,
+  "note": "Approved for cashless repair."
+},
+{
+  "_id": {
+    "$oid": "6b28379b0cf5fdfa8baa879e"
+  },
+  "claimId": "CLM-104",
+  "status": "Pending",
+  "damageCategory": "Hospital",
+  "settlementDays": null,
+  "note": "Awaiting discharge summary."
+},
+{
+  "_id": {
+    "$oid": "6b28379b0cf5fdfa8baa879f"
+  },
+  "claimId": "CLM-105",
+  "status": "Settled",
+  "damageCategory": "Hospital",
+  "settlementDays": 10,
+  "note": "Reimbursement completed."
+},
+{
+  "_id": {
+    "$oid": "6b28379b0cf5fdfa8baa87a0"
+  },
+  "claimId": "CLM-106",
+  "status": "Approved",
+  "damageCategory": "Flood",
+  "settlementDays": 14,
+  "note": "Partial payout approved."
+},
+{
+  "_id": {
+    "$oid": "6b28379b0cf5fdfa8baa87a1"
+  },
+  "claimId": "CLM-107",
+  "status": "Rejected",
+  "damageCategory": "Theft",
+  "settlementDays": 6,
+  "note": "Missing police FIR copy."
+},
+{
+  "_id": {
+    "$oid": "6b28379b0cf5fdfa8baa87a2"
+  },
+  "claimId": "CLM-108",
+  "status": "Settled",
+  "damageCategory": "Collision",
+  "settlementDays": 16,
+  "note": "Windshield & door repaired."
+}]
