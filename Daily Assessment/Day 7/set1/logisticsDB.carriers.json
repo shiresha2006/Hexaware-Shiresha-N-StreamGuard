@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "6b28454f65f0283d383e95e4"
+  },
+  "carrierId": 1,
+  "carrierName": "BlueDart Express",
+  "serviceTier": "Air"
+},
+{
+  "_id": {
+    "$oid": "6b28454f65f0283d383e95e5"
+  },
+  "carrierId": 2,
+  "carrierName": "SwiftFreight",
+  "serviceTier": "Surface"
+},
+{
+  "_id": {
+    "$oid": "6b28454f65f0283d383e95e6"
+  },
+  "carrierId": 3,
+  "carrierName": "MetroCargo",
+  "serviceTier": "Express"
+}]

@@ -1,0 +1,91 @@
+[{
+  "_id": {
+    "$oid": "6b283c72af57ca12cd069f73"
+  },
+  "eventId": 1,
+  "subscriberId": 1,
+  "tower": "TWR-CHN-01",
+  "eventTime": {
+    "$date": "2026-12-20T09:15:00.000Z"
+  },
+  "sessionMins": 12,
+  "dataMb": 120
+},
+{
+  "_id": {
+    "$oid": "6b283c72af57ca12cd069f74"
+  },
+  "eventId": 2,
+  "subscriberId": 2,
+  "tower": "TWR-CHN-01",
+  "eventTime": {
+    "$date": "2026-12-20T09:45:00.000Z"
+  },
+  "sessionMins": 18,
+  "dataMb": 240
+},
+{
+  "_id": {
+    "$oid": "6b283c72af57ca12cd069f75"
+  },
+  "eventId": 3,
+  "subscriberId": 3,
+  "tower": "TWR-BLR-02",
+  "eventTime": {
+    "$date": "2026-12-20T10:10:00.000Z"
+  },
+  "sessionMins": 25,
+  "dataMb": 350
+},
+{
+  "_id": {
+    "$oid": "6b283c72af57ca12cd069f76"
+  },
+  "eventId": 4,
+  "subscriberId": 4,
+  "tower": "TWR-CHN-01",
+  "eventTime": {
+    "$date": "2026-12-20T10:30:00.000Z"
+  },
+  "sessionMins": 15,
+  "dataMb": 200
+},
+{
+  "_id": {
+    "$oid": "6b283c72af57ca12cd069f77"
+  },
+  "eventId": 5,
+  "subscriberId": 5,
+  "tower": "TWR-MUM-03",
+  "eventTime": {
+    "$date": "2026-12-20T14:20:00.000Z"
+  },
+  "sessionMins": 30,
+  "dataMb": 480
+},
+{
+  "_id": {
+    "$oid": "6b283c72af57ca12cd069f78"
+  },
+  "eventId": 6,
+  "subscriberId": 6,
+  "tower": "TWR-BLR-02",
+  "eventTime": {
+    "$date": "2026-12-20T14:50:00.000Z"
+  },
+  "sessionMins": 10,
+  "dataMb": 90
+},
+{
+  "_id": {
+    "$oid": "6b283c72af57ca12cd069f79"
+  },
+  "eventId": 7,
+  "subscriberId": 7,
+  "tower": "TWR-CHN-01",
+  "eventTime": {
+    "$date": "2026-12-20T18:05:00.000Z"
+  },
+  "sessionMins": 20,
+  "dataMb": 310
+}]
