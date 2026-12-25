@@ -69,3 +69,45 @@ DECLARE @Bal DECIMAL(10,2);
 EXEC dbo.usp_Recharge @SubscriberID = 1, @PlanID = 1, @Amount = 199.00, @NewBalance = @Bal OUTPUT;
 SELECT @Bal AS UpdatedBalance;
 GO
+
+
+
+CREATE OR ALTER FUNCTION dbo.fn_ValidityDaysLeft (
+    @SubscriberID INT
+)
+RETURNS INT
+AS
+BEGIN
+    DECLARE @EndDate DATE;
+    SELECT @EndDate = ValidityEndDate FROM Subscribers WHERE SubscriberID = @SubscriberID;
+
+    IF @EndDate IS NULL OR @EndDate < CAST(GETDATE() AS DATE)
+        RETURN 0;
+
+    RETURN DATEDIFF(DAY, CAST(GETDATE() AS DATE), @EndDate);
+END;
+GO
+
+CREATE OR ALTER FUNCTION dbo.fn_GetLastFiveRecharges (
+    @SubscriberID INT
+)
+RETURNS TABLE
+AS
+RETURN (
+    SELECT TOP (5)
+        r.RechargeID,
+        p.PlanName,
+        r.Amount,
+        r.RechargeDate
+    FROM RechargeHistory r
+    INNER JOIN Plans p ON r.PlanID = p.PlanID
+    WHERE r.SubscriberID = @SubscriberID
+    ORDER BY r.RechargeDate DESC
+);
+GO
+
+SELECT SubscriberID, PhoneNumber, dbo.fn_ValidityDaysLeft(SubscriberID) AS DaysLeft
+FROM dbo.vw_prepaid_subscribers;
+
+SELECT * FROM dbo.fn_GetLastFiveRecharges(1);
+GO
